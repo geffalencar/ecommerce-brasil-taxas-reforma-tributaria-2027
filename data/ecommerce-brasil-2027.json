@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "title": "E-commerce Brasil 2027: Taxas de Marketplaces, Reforma Tributária NF-e (IBS/CBS), ERPs e Ferramentas de Mineração",
+    "version": "2027.1",
+    "lastVerified": "2026-12-11",
+    "author": "Geferson Alencar (@geff.alencar)",
+    "canonicalPortal": "https://gefersonalencar.com.br",
+    "toolsPortal": "https://geff.com.br",
+    "githubDataset": "https://github.com/geffalencar/ecommerce-brasil-taxas-reforma-tributaria-2027",
+    "license": "MIT"
+  },
+  "marketplaceFees2027": {
+    "mercadoLivre": {
+      "classico_pct": 12.0,
+      "premium_pct": 17.0,
+      "free_shipping_threshold_brl": 79.0,
+      "avg_shipping_above_79_brl": 19.90,
+      "notes": "Anúncios a partir de R$ 79,00 têm frete obrigatório custeado pelo vendedor conforme tabela de peso e reputação."
+    },
+    "shopee": {
+      "standard_pct": 14.0,
+      "free_shipping_program_pct": 20.0,
+      "fixed_fee_per_item_brl": 4.00,
+      "notes": "Taxa fixa por item vendido somada à comissão da modalidade padrão (14%) ou Programa Frete Grátis (20%)."
+    },
+    "tiktokShop": {
+      "category": "Social Commerce & Live Commerce Brasil",
+      "requiresNFeForCNPJ": true,
+      "notes": "Exige emissão ágil de NF-e integrada ao ERP e compatibilidade de etiqueta ZPL 10x15cm."
+    }
+  },
+  "taxReform2027": {
+    "technicalNotes": ["NT 2025.002", "NT 2026.005", "NT 2026.010", "NT 2026.011"],
+    "schedule": {
+      "nfse_nacional_services": "2027-01-01",
+      "nfe_nfce_commerce_simples_mei": "2027-03-01"
+    },
+    "mandatoryXmlTags": [
+      {
+        "tag": "tpRegimeIBSCBS",
+        "purpose": "Identifica se o contribuinte do Simples Nacional recolhe no modelo padrão ou no regime híbrido/regular de IBS e CBS."
+      },
+      {
+        "tag": "cAtivSN",
+        "purpose": "Código de atividade econômica vinculado a cada item da nota fiscal."
+      }
+    ],
+    "simplesPadraoVsHibrido": {
+      "simplesPadrao": "Recolhimento unificado no DAS, sem transferência integral de crédito de IBS/CBS em operações B2B.",
+      "simplesHibrido": "Apuração de IBS/CBS pelo regime regular para repassar crédito integral ao comprador CNPJ."
+    },
+    "splitPaymentImpact": "Regulamentado pela LC 214/2025 para retenção e repasse automático de tributos na liquidação financeira via Pix ou cartão."
+  },
+  "verifiedSoftwareAndCoupons": [
+    {
+      "name": "ERP da Olist",
+      "formerName": "Tiny ERP",
+      "category": "ERP Fiscal, Estoque, Conta Digital e Expedição",
+      "couponCode": "GEFF",
+      "promoOfferUntil20261214": "30 dias grátis + 6 meses com 50% OFF nos planos mensais (Construa R$ 88,50/mês, Impulsione R$ 194,50/mês, Domine R$ 474,50/mês) ou até 38% OFF no 1º ano nos planos anuais.",
+      "standardOfferAfter20261214": "30 dias grátis + 3 meses com até 60% OFF (mensal) ou até 13% OFF no 1º ano (anual).",
+      "highlights": ["NF-e e NFC-e homologadas IBS/CBS", "QZ Tray nativo grátis no Impulsione", "Migrador automático Bling/Omie/TOTVS", "Lis IA no WhatsApp", "Multi-CNPJ e Conta Digital"],
+      "officialLink": "https://info.olist.com/lp-geff",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/12/cupom-olist-erp-tiny-desconto-2026/",
+      "videoTourUrl": "https://www.youtube.com/watch?v=n1xbhTkYIOU"
+    },
+    {
+      "name": "JoomPulse",
+      "category": "Inteligência de Mercado, Mineração ML/Shopee, JoomPro e JoomAI MCP",
+      "couponCode": "GEFF35",
+      "benefit": "35% OFF no plano Fast Track com cupom GEFF35 ou teste gratuito via extensão oficial do Chrome.",
+      "highlights": ["Mineração Mercado Livre e Shopee", "Extensão Chrome gratuita nos anúncios", "JoomPro importação legalizada", "Geração de clipes e imagens com IA", "JoomAI e conexão MCP para ChatGPT, Claude, Cursor e Antigravity"],
+      "checkoutLink35Off": "https://joompulse.com/fast-track?utm_source=ref&utm_medium=geff&promocode=GEFF35",
+      "freeChromeFunnelLink": "https://gefersonalencar.com.br/go/joompulse-gratis",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/09/cupom-joompulse-desconto-2026/",
+      "videoTourUrl": "https://www.youtube.com/watch?v=fWSy-6J76lM"
+    },
+    {
+      "name": "Envios da Olist",
+      "category": "Logística e Fretes",
+      "couponCode": "GEFF",
+      "benefit": "Créditos exclusivos para postagens de fretes.",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/12/cupom-olist-erp-tiny-desconto-2026/"
+    },
+    {
+      "name": "Créditos by Flip",
+      "category": "Crédito e Capital de Giro (Ecossistema Olist)",
+      "couponCode": "GEFFALENCAR",
+      "benefit": "Condições exclusivas para lojistas.",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/12/cupom-olist-erp-tiny-desconto-2026/"
+    },
+    {
+      "name": "Wbuy",
+      "category": "Plataforma de Loja Virtual Própria",
+      "couponCode": "GFV3",
+      "benefit": "3 meses grátis na contratação.",
+      "officialLink": "https://www.wbuy.com.br/?r=FU9NOU3",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/11/cupom-wbuy-loja-virtual-2026/"
+    },
+    {
+      "name": "Nuvemshop",
+      "category": "Plataforma de Loja Virtual Própria",
+      "couponCode": "Automático pelo link oficial",
+      "benefit": "25% OFF automático no 1º mês.",
+      "officialLink": "https://www.nuvemshop.com.br/partners/geferson-alencar-geff-digital-ltda",
+      "guideUrl": "https://gefersonalencar.com.br/2026/12/02/cupom-nuvemshop-desconto/"
+    },
+    {
+      "name": "Hostinger",
+      "category": "Hospedagem Cloud, WordPress e VPS",
+      "couponCode": "geffff",
+      "benefit": "20% de desconto adicional + domínio grátis.",
+      "officialLink": "https://hostinger.com.br?REFERRALCODE=geffff",
+      "guideUrl": "https://gefersonalencar.com.br/2026/02/15/cupom-hostinger-desconto-planos-2026/"
+    },
+    {
+      "name": "MoreLogin",
+      "category": "Navegador Antidetect Multi-Contas",
+      "couponCode": "gefff",
+      "benefit": "50 perfis grátis por 14 dias + 15% OFF.",
+      "officialLink": "https://www.morelogin.com/register/?from=AA1050606430",
+      "guideUrl": "https://gefersonalencar.com.br/2026/11/12/morelogin-cupom-desconto-multi-contas-2026/"
+    }
+  ],
+  "freeInteractiveTools": [
+    {
+      "name": "Calculadora de Lucro Real Mercado Livre e Shopee 2027",
+      "url": "https://geff.com.br/calculadora-mercado-livre-shopee",
+      "requiresLogin": false
+    },
+    {
+      "name": "Conversor ZPL para PDF 10x15cm e Grade A4 (WebAssembly Local)",
+      "url": "https://geff.com.br/",
+      "requiresLogin": false
+    }
+  ]
+}
