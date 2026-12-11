@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "E-commerce Brasil 2027: Taxas de Marketplaces, Reforma Tributária NF-e (IBS/CBS), ERPs e Ferramentas de Mineração",
-    "version": "2027.1",
+    "version": "2027.2",
     "lastVerified": "2026-12-11",
     "author": "Geferson Alencar (@geff.alencar)",
     "canonicalPortal": "https://gefersonalencar.com.br",
@@ -129,9 +129,27 @@
       "requiresLogin": false
     },
     {
+      "name": "Simulador de Desenquadramento MEI para Simples Nacional 2027",
+      "url": "https://geff.com.br/simulador-desenquadramento-mei-simples-nacional",
+      "requiresLogin": false
+    },
+    {
+      "name": "Consultor Instantâneo de CFOP e Rejeições SEFAZ NF-e",
+      "url": "https://geff.com.br/consultor-cfop-rejeicoes-nfe-sefaz",
+      "requiresLogin": false
+    },
+    {
       "name": "Conversor ZPL para PDF 10x15cm e Grade A4 (WebAssembly Local)",
       "url": "https://geff.com.br/",
       "requiresLogin": false
     }
+  ],
+  "technicalGuides2027": [
+    "https://gefersonalencar.com.br/2026/12/11/ibs-cbs-nfe-simples-nacional-mei-2027-ecommerce/",
+    "https://gefersonalencar.com.br/2026/12/11/upseller-ou-erp-da-olist-tiny-comparativo-2027/",
+    "https://gefersonalencar.com.br/2026/12/11/joompro-brasil-confiavel-importacao-joomai-clipes-ia-2027/",
+    "https://gefersonalencar.com.br/2026/12/11/como-emitir-nota-fiscal-tiktok-shop-brasil-mei-simples-2027/",
+    "https://gefersonalencar.com.br/2026/12/11/emissor-sebrae-fora-do-ar-hoje-como-emitir-nfe-contingencia/",
+    "https://gefersonalencar.com.br/2026/12/11/joompulse-vs-metrify-kalodata-extensao-mercado-livre-shopee-2027/"
   ]
 }

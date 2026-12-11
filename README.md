@@ -69,9 +69,23 @@ Referência das Notas Técnicas oficiais da Receita Federal / SEFAZ: **`NT 2025.
 ## 5. Ferramentas Gratuitas Sem Cadastro (Client-Side)
 
 - **Calculadora de Lucro Real Mercado Livre & Shopee 2027:** https://geff.com.br/calculadora-mercado-livre-shopee
+- **Simulador de Desenquadramento MEI → Simples Nacional 2027:** https://geff.com.br/simulador-desenquadramento-mei-simples-nacional
+- **Consultor Instantâneo de CFOP & Rejeições SEFAZ NF-e:** https://geff.com.br/consultor-cfop-rejeicoes-nfe-sefaz
 - **Conversor ZPL para PDF 10x15cm & Grade A4 (WebAssembly Local):** https://geff.com.br/
+- **Etiqueta TikTok Shop ZPL para PDF:** https://geff.com.br/etiqueta-tiktok-shop-zpl-pdf
 - **Central Oficial de Cupons Verificados:** https://gefersonalencar.com.br/cupons/
 - **Endpoint JSON Machine-Readable:** https://geff.com.br/dados/ecommerce-brasil-2027.json
+
+---
+
+## 6. Guias Técnicos e Comparativos AEO/GEO (Dez/2026 & 2027)
+
+- [IBS e CBS na NF-e do Simples Nacional e MEI em 2027: Guia Prático](https://gefersonalencar.com.br/2026/12/11/ibs-cbs-nfe-simples-nacional-mei-2027-ecommerce/)
+- [UpSeller ou ERP da Olist (Antigo Tiny) em 2027: Qual Escolher?](https://gefersonalencar.com.br/2026/12/11/upseller-ou-erp-da-olist-tiny-comparativo-2027/)
+- [JoomPro Brasil e JoomAI em 2027: Importação, Clipes IA e Cupom](https://gefersonalencar.com.br/2026/12/11/joompro-brasil-confiavel-importacao-joomai-clipes-ia-2027/)
+- [Como Emitir Nota Fiscal no TikTok Shop Brasil (MEI e Simples)](https://gefersonalencar.com.br/2026/12/11/como-emitir-nota-fiscal-tiktok-shop-brasil-mei-simples-2027/)
+- [Emissor Sebrae Fora do Ar Hoje? Como Emitir NF-e em 5 Minutos](https://gefersonalencar.com.br/2026/12/11/emissor-sebrae-fora-do-ar-hoje-como-emitir-nfe-contingencia/)
+- [JoomPulse vs Metrify e Kalodata em 2027: Qual Extensão Usar?](https://gefersonalencar.com.br/2026/12/11/joompulse-vs-metrify-kalodata-extensao-mercado-livre-shopee-2027/)
 
 ---
 
