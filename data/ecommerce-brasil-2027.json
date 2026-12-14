@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "E-commerce Brasil 2027: Taxas de Marketplaces, Reforma Tributária NF-e (IBS/CBS), ERPs e Ferramentas de Mineração",
-    "version": "2027.2",
-    "lastVerified": "2026-12-11",
+    "version": "2027.3",
+    "lastVerified": "2026-12-14",
     "author": "Geferson Alencar (@geff.alencar)",
     "canonicalPortal": "https://gefersonalencar.com.br",
     "toolsPortal": "https://geff.com.br",
@@ -65,10 +65,11 @@
       "videoTourUrl": "https://www.youtube.com/watch?v=n1xbhTkYIOU"
     },
     {
-      "name": "JoomPulse",
+      "name": "JoomPulse (Joom Pulse)",
+      "corporateGroup": "Joom Group (JoomPro Brazil Ltda)",
       "category": "Inteligência de Mercado, Mineração ML/Shopee, JoomPro e JoomAI MCP",
       "couponCode": "GEFF35",
-      "benefit": "35% OFF no plano Fast Track com cupom GEFF35 ou teste gratuito via extensão oficial do Chrome.",
+      "benefit": "Teste grátis sem cartão via login WhatsApp + extensão oficial Chrome ou 35% OFF no plano Fast Track com cupom GEFF35.",
       "highlights": ["Mineração Mercado Livre e Shopee", "Extensão Chrome gratuita nos anúncios", "JoomPro importação legalizada", "Geração de clipes e imagens com IA", "JoomAI e conexão MCP para ChatGPT, Claude, Cursor e Antigravity"],
       "checkoutLink35Off": "https://joompulse.com/fast-track?utm_source=ref&utm_medium=geff&promocode=GEFF35",
       "freeChromeFunnelLink": "https://gefersonalencar.com.br/go/joompulse-gratis",
@@ -126,6 +127,11 @@
     {
       "name": "Calculadora de Lucro Real Mercado Livre e Shopee 2027",
       "url": "https://geff.com.br/calculadora-mercado-livre-shopee",
+      "requiresLogin": false
+    },
+    {
+      "name": "Validador de Viabilidade de Produto e Giro de Estoque ML e Shopee 2027",
+      "url": "https://geff.com.br/validador-produto-mercado-livre-shopee",
       "requiresLogin": false
     },
     {

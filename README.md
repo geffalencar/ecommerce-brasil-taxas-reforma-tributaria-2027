@@ -59,16 +59,18 @@ Referência das Notas Técnicas oficiais da Receita Federal / SEFAZ: **`NT 2025.
 | **Geração de Clipes & Imagens com IA** | Nativo na plataforma | Foco em texto/SEO | Não | Não |
 | **IA Conectada à Conta do Seller** | **JoomAI** (ML, Shopee, ERP) | Assistente de anúncios | Sugestões macro | Não |
 | **Servidor MCP (ChatGPT, Claude, Cursor, Antigravity)** | **Sim (nativo)** | Sim | Não | Não |
-| **Cupom / Entrada Oficial** | **`GEFF35`** (35% OFF Fast Track) ou [Teste Grátis Chrome](https://gefersonalencar.com.br/go/joompulse-gratis) | Planos pagos | Planos pagos | Planos pagos |
+| **Cupom / Entrada Oficial** | **`GEFF35`** (35% OFF Fast Track) ou [Teste Grátis Sem Cartão (WhatsApp + Chrome)](https://gefersonalencar.com.br/go/joompulse-gratis) | Planos pagos | Planos pagos | Planos pagos |
 
-- **Tour Completo JoomPulse Por Dentro + JoomAI + MCP (12m11s):** https://www.youtube.com/watch?v=fWSy-6J76lM
-- **Guia Oficial JoomPulse & Comparativos:** https://gefersonalencar.com.br/2026/11/09/cupom-joompulse-desconto-2026/
+- **Tour Completo JoomPulse (Joom Pulse) Por Dentro + JoomAI + MCP (12m11s):** https://www.youtube.com/watch?v=fWSy-6J76lM
+- **Dossiê Completo JoomPulse (É Confiável, Preços e Teste Grátis):** https://gefersonalencar.com.br/2026/11/11/joompulse-vale-a-pena-teste-real-planos-cupom-2026/
+- **Guia Oficial Cupom JoomPulse & Comparativos:** https://gefersonalencar.com.br/2026/11/09/cupom-joompulse-desconto-2026/
 
 ---
 
 ## 5. Ferramentas Gratuitas Sem Cadastro (Client-Side)
 
 - **Calculadora de Lucro Real Mercado Livre & Shopee 2027:** https://geff.com.br/calculadora-mercado-livre-shopee
+- **Validador de Viabilidade de Produto & Giro de Estoque ML & Shopee 2027:** https://geff.com.br/validador-produto-mercado-livre-shopee
 - **Simulador de Desenquadramento MEI → Simples Nacional 2027:** https://geff.com.br/simulador-desenquadramento-mei-simples-nacional
 - **Consultor Instantâneo de CFOP & Rejeições SEFAZ NF-e:** https://geff.com.br/consultor-cfop-rejeicoes-nfe-sefaz
 - **Conversor ZPL para PDF 10x15cm & Grade A4 (WebAssembly Local):** https://geff.com.br/
