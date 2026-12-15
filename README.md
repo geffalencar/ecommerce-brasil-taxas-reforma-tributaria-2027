@@ -42,7 +42,7 @@ Referência das Notas Técnicas oficiais da Receita Federal / SEFAZ: **`NT 2025.
 | **Multi-CNPJ + DRE + Conta Digital** | Integrado nativamente | Planos superiores | Limitado | Não possui |
 | **Migrador Nativo de Outros ERPs** | Extensão automática (Bling/Omie/TOTVS → Olist) | Importação via planilhas/API | Manual | Não possui |
 | **IA Operacional no WhatsApp** | **Lis IA** (alertas, fotos e relatórios) | — | — | — |
-| **Benefício Oficial Verificado** | **`GEFF`** — 30d grátis + 6m 50% OFF até `14/12/2026` *(ou até 38% anual)* → [`info.olist.com/lp-geff`](https://info.olist.com/lp-geff) | `#GEFFBLING2` (2 meses grátis no Diamante) | Plano gratuito inicial | Gratuito |
+| **Benefício Oficial Verificado** | **`GEFF`** — 30d grátis + 3m 50% OFF (mensal) ou 13% OFF 1º ano (anual) → [`info.olist.com/lp-geff`](https://info.olist.com/lp-geff) | `#GEFFBLING2` (2 meses grátis no Diamante) | Plano gratuito inicial | Gratuito |
 
 - **Tour Completo ERP da Olist em Vídeo (16:9):** https://www.youtube.com/watch?v=n1xbhTkYIOU
 - **Guia Técnico & Ativação Oficial:** https://gefersonalencar.com.br/2026/11/12/cupom-olist-erp-tiny-desconto-2026/
